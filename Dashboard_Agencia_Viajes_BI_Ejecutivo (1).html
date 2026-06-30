@@ -1,0 +1,49 @@
+
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>Dashboard Agencia de Viajes</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial;background:linear-gradient(135deg,#f7f3e8,#fff);color:#333}
+.header{background:linear-gradient(90deg,#5D4037,#8D6E63,#F9A825);color:white;padding:20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.logo{font-size:42px} h1{margin:0} .sub{font-size:18px}
+.container{padding:18px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.card{background:white;border-radius:18px;padding:18px;box-shadow:0 10px 25px rgba(0,0,0,.15);transition:.3s}
+.card:hover{transform:translateY(-6px) scale(1.02)}
+.k{font-size:34px;font-weight:bold;color:#6D4C41} .t{color:#777}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.panel{background:#fff;border-radius:18px;padding:16px;box-shadow:0 10px 25px rgba(0,0,0,.12)}
+.panel h2{margin-top:0;background:#F9A825;color:#4E342E;padding:10px;border-radius:10px}
+.barrow{display:flex;align-items:center;gap:10px;margin:10px 0}
+.barrow span{width:120px} .bar{flex:1;background:#eee;border-radius:10px;height:18px}
+.bar div{height:18px;background:linear-gradient(90deg,#8D6E63,#F9A825);border-radius:10px;box-shadow:0 0 8px #F9A825}
+table{width:100%;border-collapse:collapse}th{background:#6D4C41;color:#fff}td,th{padding:8px;border-bottom:1px solid #ddd}
+.ok{color:#2e7d32;font-weight:bold}.warn{color:#ef6c00;font-weight:bold}
+.footer{margin-top:20px;text-align:center;color:#666}
+</style></head>
+<body>
+<div class="header">
+<div><div class="logo">🧳✈️</div></div>
+<div><h1>Dashboard Ejecutivo - Agencia de Viajes</h1><div class="sub">Honduras | Fecha: 30/06/2026</div></div>
+<div><b>Business Intelligence</b><br>Reporte Estratégico</div>
+</div>
+<div class="container">
+<div class="cards">
+<div class="card"><div>👥 Clientes</div><div class="k">10</div></div>
+<div class="card"><div>🏝️ Destinos</div><div class="k">10</div></div>
+<div class="card"><div>🎒 Paquetes</div><div class="k">10</div></div>
+<div class="card"><div>📅 Reservas</div><div class="k">10</div></div>
+<div class="card"><div>💰 Ingresos</div><div class="k">L 9,780</div></div>
+</div>
+<div class="grid">
+<div class="panel"><h2>📊 Métodos de Pago</h2><div class="barrow"><span>Tarjeta</span><div class="bar"><div style="width:250.0px"></div></div><b>5</b></div><div class="barrow"><span>Transferencia</span><div class="bar"><div style="width:150.0px"></div></div><b>3</b></div><div class="barrow"><span>Efectivo</span><div class="bar"><div style="width:100.0px"></div></div><b>2</b></div></div>
+<div class="panel"><h2>📈 Estado de Reservas</h2>
+<p>Confirmadas: <b>7</b></p>
+<div style="background:#eee;border-radius:12px"><div style="width:70%;height:24px;background:linear-gradient(90deg,#5D4037,#F9A825);border-radius:12px"></div></div>
+<p>Pendientes: <b>3</b></p>
+</div>
+</div>
+<div class="panel" style="margin-top:20px"><h2>📋 Detalle de Reservas</h2>
+<table><tr><th>ID</th><th>Cliente</th><th>Estado</th><th>Total</th></tr><tr><td>1</td><td>Daniela</td><td class='ok'>Confirmada</td><td>L 1,300</td></tr><tr><td>2</td><td>Carlos</td><td class='warn'>Pendiente</td><td>L 550</td></tr><tr><td>3</td><td>Ana</td><td class='ok'>Confirmada</td><td>L 700</td></tr><tr><td>4</td><td>Jorge</td><td class='ok'>Confirmada</td><td>L 1,350</td></tr><tr><td>5</td><td>María</td><td class='warn'>Pendiente</td><td>L 960</td></tr><tr><td>6</td><td>Luis</td><td class='ok'>Confirmada</td><td>L 900</td></tr><tr><td>7</td><td>Sofía</td><td class='ok'>Confirmada</td><td>L 1,200</td></tr><tr><td>8</td><td>Pedro</td><td class='ok'>Confirmada</td><td>L 740</td></tr><tr><td>9</td><td>Karla</td><td class='ok'>Confirmada</td><td>L 280</td></tr><tr><td>10</td><td>Ricardo</td><td class='warn'>Pendiente</td><td>L 1,800</td></tr></table>
+</div>
+<div class="footer">Diseño inspirado en la referencia proporcionada por el usuario. Colores corporativos en tonos café y amarillo.</div>
+</div></body></html>
